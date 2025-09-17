@@ -1,0 +1,108 @@
+/* Umumiy */
+body {
+  font-family: "Orbitron", "Segoe UI", sans-serif;
+  margin: 0;
+  padding :px;
+  padding-left: 600px;
+  background: #0a0f2c; /* navy dark */
+  color: #f2f2f2;
+  min-height: 100vh;
+}
+
+/* Layout */
+.layout {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  background: #111a3a;
+  padding: 14px 20px;
+  border-left: 4px solid #ff0033;
+  margin-bottom: 25px;
+  box-shadow: 0 0 12px rgba(255, 0, 51, 0.6);
+}
+
+.nav-link {
+  color: #ff0033;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  color: #fff;
+  text-shadow: 0 0 12px #ff0033, 0 0 24px #ff0033;
+}
+
+/* Title */
+.title {
+  margin-bottom: 20px;
+  color: #ff0033;
+  border-bottom: 2px solid #ff0033;
+  display: inline-block;
+  padding-bottom: 4px;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px #ff0033;
+}
+
+/* User list */
+.user-list {
+  list-style: none;
+  padding: 0;
+}
+
+.user-list li {
+  margin: 12px 0;
+}
+
+.user-link {
+  display: block;
+  background: #111a3a;
+  padding: 14px 18px;
+  border-left: 4px solid transparent;
+  border-radius: 6px;
+  text-decoration: none;
+  color: #f2f2f2;
+  transition: 0.25s;
+}
+
+.user-link:hover {
+  border-left: 4px solid #ff0033;
+  background: #0a0f2c;
+  color: #ff0033;
+  box-shadow: 0 0 14px rgba(255, 0, 51, 0.6);
+  transform: translateX(5px);
+}
+
+/* User detail card */
+.user-card {
+  background: #111a3a;
+  padding: 25px;
+  border-left: 4px solid #ff0033;
+  border-radius: 8px;
+  box-shadow: 0 0 18px rgba(255, 0, 51, 0.5);
+  max-width: 400px;
+}
+
+.user-card h2 {
+  margin-top: 0;
+  color: #ff0033;
+  text-transform: uppercase;
+  text-shadow: 0 0 10px #ff0033;
+}
+
+.user-card p {
+  margin: 10px 0;
+}
+
+.not-found {
+  color: #ff0033;
+  font-weight: bold;
+  text-shadow: 0 0 8px #ff0033;
+}
